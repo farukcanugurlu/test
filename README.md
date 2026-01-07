@@ -1,6 +1,6 @@
 # Anılarımız - Fotoğraf Galerisi
 
-Sevgilinizle birlikte geçirdiğiniz güzel anları sergileyen modern bir fotoğraf galerisi.
+Sevgilinizle birlikte geçirdiğiniz güzel anları sergileyen modern bir fotoğraf galerisi. 
 
 ## Özellikler
 
